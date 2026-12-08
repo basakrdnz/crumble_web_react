@@ -29,7 +29,7 @@ const About = () => {
   return (
     <section id="about" className="bg-sand">
       <div className="mx-auto max-w-7xl px-5 pt-20 lg:px-10 lg:pt-32">
-        <SectionHeader eyebrow="Hakkımızda" title={<>Crumble'a <span className="italic text-olive">hoş geldiniz.</span></>}>
+        <SectionHeader eyebrow="Hakkımızda" title={<>Crumble'a <span className="text-olive">hoş geldiniz.</span></>}>
           Harika lezzetlerin harika malzemelerle başladığına inanıyoruz. Kapımızdan geçen her misafire rahatlık ve neşe
           getiren tatlılar, sandviçler ve taze içecekler sunuyoruz.
         </SectionHeader>
@@ -41,7 +41,7 @@ const About = () => {
                 <feature.icon className="h-7 w-7 text-olive" strokeWidth={1.5} aria-hidden="true" />
                 <span className="text-xs tabular-nums text-muted">{String(i + 1).padStart(2, "0")}</span>
               </div>
-              <h3 className="mt-6 font-serif text-[28px] font-semibold leading-tight">{feature.title}</h3>
+              <h3 className="mt-6 font-display text-[28px] font-bold leading-tight">{feature.title}</h3>
               <p className="mt-3 leading-relaxed text-muted">{feature.description}</p>
             </Reveal>
           ))}

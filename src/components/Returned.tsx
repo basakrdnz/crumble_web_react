@@ -14,10 +14,10 @@ const Returned = () => {
   return (
     <section aria-label="Geri gelenler" className="bg-paper pb-4 lg:pb-8">
       <div className="mx-auto max-w-7xl px-5 lg:px-10">
-        <h2 className="mb-3 flex items-center gap-3 font-serif text-2xl font-semibold lg:mb-5 lg:text-3xl">
+        <h2 className="mb-3 flex items-center gap-3 font-display text-2xl font-bold lg:mb-5 lg:text-3xl">
           <span className="h-px w-6 bg-brick" aria-hidden="true" />
           <span>
-            Geri <span className="italic text-brick">gelenler</span>
+            Geri <span className="text-brick">gelenler</span>
           </span>
         </h2>
         <div className="grid grid-cols-2 gap-3 lg:max-w-4xl lg:gap-4">
@@ -34,7 +34,7 @@ const Returned = () => {
                 <Icon name="yemek" className="h-9 w-9 text-ink/60 sm:h-11 sm:w-11 lg:h-12 lg:w-12" />
               </span>
               <span className="min-w-0">
-                <span className="block font-serif text-[17px] font-semibold leading-tight sm:text-xl">{name}</span>
+                <span className="block font-display text-[17px] font-bold leading-tight sm:text-xl">{name}</span>
               </span>
             </button>
           ))}

@@ -40,7 +40,7 @@ const Header = () => {
         <div className="mx-auto flex h-full max-w-7xl items-center justify-between px-5 lg:px-10">
           <button
             onClick={() => scrollToSection("home")}
-            className={`font-serif text-[28px] font-medium leading-none tracking-[0.09em] transition-colors ${
+            className={`font-logo text-[28px] font-medium leading-none tracking-[0.09em] transition-colors ${
               solid ? "text-olive" : "text-white"
             }`}
             aria-label="Crumble ana sayfa"
@@ -87,7 +87,7 @@ const Header = () => {
             <button
               key={item.target}
               onClick={() => scrollToSection(item.target)}
-              className="border-b border-line py-3.5 text-left font-serif text-2xl font-semibold text-ink last:border-0 hover:text-olive"
+              className="border-b border-line py-3.5 text-left font-display text-2xl font-bold text-ink last:border-0 hover:text-olive"
             >
               {item.label}
             </button>

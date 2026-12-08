@@ -26,8 +26,8 @@ const Detox = () => (
           <span className="h-px w-8 bg-current" aria-hidden="true" />
           Detox
         </p>
-        <h2 className="mt-5 font-serif text-[clamp(52px,14vw,72px)] font-semibold leading-[0.9] tracking-[-0.01em] lg:text-[clamp(72px,7vw,108px)]">
-          Biri <span className="italic text-leaf">detox</span>
+        <h2 className="mt-5 font-display text-[clamp(52px,14vw,72px)] font-extrabold leading-[0.9] tracking-[-0.035em] lg:text-[clamp(72px,7vw,108px)]">
+          Biri <span className="text-leaf">detox</span>
           <br />
           mu dedi?
         </h2>
@@ -42,7 +42,7 @@ const Detox = () => (
                 <span className={`h-2.5 w-2.5 rounded-full ${d.color}`} aria-hidden="true" />
                 {d.no}
               </span>
-              <span className="font-serif text-[23px] font-semibold leading-tight sm:text-[28px] lg:text-[30px]">
+              <span className="font-display text-[23px] font-bold leading-tight sm:text-[28px] lg:text-[30px]">
                 {d.ingredients.join(" · ")}
               </span>
             </li>

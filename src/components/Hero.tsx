@@ -28,11 +28,11 @@ const Hero = () => {
           <span className="h-px w-8 bg-current" aria-hidden="true" />
           Güneypark · Çankaya<span className="hidden sm:inline"> · 2022'den beri</span>
         </p>
-        <h1 className="mt-6 max-w-4xl font-serif font-semibold leading-[0.92] tracking-[-0.02em]">
+        <h1 className="mt-6 max-w-4xl font-display font-extrabold leading-[0.92] tracking-[-0.035em]">
           <span className="rise block text-[clamp(52px,14vw,76px)] lg:text-[clamp(84px,8vw,128px)]" style={{ animationDelay: "120ms" }}>
             Kahve, kurabiye
           </span>
-          <span className="rise block text-[clamp(52px,14vw,76px)] italic text-cream lg:text-[clamp(84px,8vw,128px)]" style={{ animationDelay: "240ms" }}>
+          <span className="rise block text-[clamp(52px,14vw,76px)] text-cream lg:text-[clamp(84px,8vw,128px)]" style={{ animationDelay: "240ms" }}>
             ve biraz sohbet.
           </span>
         </h1>

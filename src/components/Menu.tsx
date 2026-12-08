@@ -121,7 +121,7 @@ const Menu = () => {
   return (
     <section id="menu" className="bg-paper pt-8 lg:pt-16">
       <div className="mx-auto max-w-7xl px-5 lg:px-10">
-        <SectionHeader eyebrow="Menü" title={<>Ne yesek, <span className="italic text-olive">ne içsek?</span></>}>
+        <SectionHeader eyebrow="Menü" title={<>Ne yesek, <span className="text-olive">ne içsek?</span></>}>
           Kahveden detoxa, makarnadan bagete. Vitrindekiler için kırmızı bölüme bakın; her gün değişir.
         </SectionHeader>
       </div>
@@ -171,7 +171,7 @@ const Menu = () => {
                       }`}
                     >
                       <span className="w-5 text-xs tabular-nums text-muted">{String(i + 1).padStart(2, "0")}</span>
-                      <span className="font-serif text-[26px] font-semibold leading-tight">{s.nav}</span>
+                      <span className="font-display text-[26px] font-bold leading-tight">{s.nav}</span>
                     </a>
                   </li>
                 );
@@ -190,7 +190,7 @@ const Menu = () => {
               >
                 <div className="lg:col-span-4">
                   <Icon name={s.icon} className="h-12 w-12 lg:h-16 lg:w-16" />
-                  <h3 className="mt-3 font-serif text-[clamp(52px,15vw,68px)] font-semibold leading-[0.9] lg:text-[88px]">Varsa Kap!</h3>
+                  <h3 className="mt-3 font-display text-[clamp(52px,15vw,68px)] font-extrabold tracking-[-0.035em] leading-[0.9] lg:text-[88px]">Varsa Kap!</h3>
                   <p className="mt-4 max-w-[30ch] text-on-brick-muted lg:text-lg">{s.lede}</p>
                 </div>
                 <div className="mt-7 grid grid-cols-1 gap-6 min-[361px]:grid-cols-2 lg:col-span-5 lg:mt-0">
@@ -210,7 +210,7 @@ const Menu = () => {
               <section key={s.id} id={s.id} className="scroll-mt-14 pt-12 first:pt-4 lg:scroll-mt-12 lg:border-t lg:border-line lg:mt-14 lg:pt-14 lg:first:mt-0 lg:first:border-0 lg:first:pt-0">
                 <div className="mb-2 flex items-center gap-3 lg:mb-6">
                   <Icon name={s.icon} className="h-10 w-10 text-olive lg:h-12 lg:w-12" />
-                  <h3 className="font-serif text-4xl font-semibold leading-tight lg:text-5xl">{s.title ?? s.nav}</h3>
+                  <h3 className="font-display text-4xl font-bold leading-tight lg:text-5xl">{s.title ?? s.nav}</h3>
                 </div>
                 <div className="lg:columns-2 lg:gap-14">
                   {s.groups.map((g, i) => (

@@ -4,7 +4,7 @@ import SectionHeader from "./ui/SectionHeader";
 
 const Caption = ({ title, sub }: { title: string; sub: string }) => (
   <figcaption className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/70 to-transparent p-5 pt-16 text-white">
-    <span className="block font-serif text-2xl font-semibold leading-tight md:text-3xl">{title}</span>
+    <span className="block font-display text-2xl font-bold leading-tight md:text-3xl">{title}</span>
     <span className="mt-0.5 block text-sm text-white/80">{sub}</span>
   </figcaption>
 );
@@ -16,7 +16,7 @@ const Kitchen = () => {
   return (
     <section id="kitchen" className="bg-ink py-20 text-cream lg:py-32">
       <div className="mx-auto max-w-7xl px-5 lg:px-10">
-        <SectionHeader dark eyebrow="Mutfaktan" title={<>Bugün ne <span className="italic text-cream">canın</span> çekiyor?</>}>
+        <SectionHeader dark eyebrow="Mutfaktan" title={<>Bugün ne <span className="text-cream">canın</span> çekiyor?</>}>
           Makarnalar siparişle hazırlanır, tatlılar her sabah fırından çıkar. Vitrinde ne varsa, o gün onun günü.
         </SectionHeader>
 

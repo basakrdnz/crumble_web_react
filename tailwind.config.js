@@ -27,7 +27,10 @@ export default {
         leaf: "#5E7F2A",
       },
       fontFamily: {
-        serif: ['"Cormorant Garamond"', "Garamond", '"Times New Roman"', "serif"],
+        // Başlıklar
+        display: ['"Bricolage Grotesque"', "system-ui", "-apple-system", '"Segoe UI"', "sans-serif"],
+        // Yalnızca CRUMBLE logosu (TV menüsüyle aynı)
+        logo: ['"Cormorant Garamond"', "Garamond", '"Times New Roman"', "serif"],
         sans: ["Figtree", "system-ui", "-apple-system", '"Segoe UI"', "Roboto", "sans-serif"],
       },
     },
