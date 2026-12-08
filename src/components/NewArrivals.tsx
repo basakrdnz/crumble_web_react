@@ -100,7 +100,7 @@ const Card = ({ item, hidden, onOpen }: { item: Arrival; hidden: boolean; onOpen
         <span className="h-1.5 w-1.5 rounded-full bg-brick" aria-hidden="true" />
         Yeni · {item.tag}
       </span>
-      <span className="block font-serif text-lg font-semibold leading-tight sm:text-xl">{item.name}</span>
+      <span className="block font-display text-lg font-bold leading-tight sm:text-xl">{item.name}</span>
       <span className="mt-0.5 block truncate text-[13px] text-ink/70">{item.short}</span>
     </span>
   </button>
@@ -147,7 +147,7 @@ const Detail = ({ item, onClose }: { item: Arrival; onClose: () => void }) => {
             <span className="h-1.5 w-1.5 rounded-full bg-brick" aria-hidden="true" />
             Yeni · {item.tag}
           </span>
-          <h3 className="mt-2 font-serif text-4xl font-semibold leading-none">{item.name}</h3>
+          <h3 className="mt-2 font-display text-4xl font-bold leading-none">{item.name}</h3>
           <p className="mt-3 leading-relaxed text-muted">{desc}</p>
           <ul className="mt-5 border-t border-line">
             {item.variants.map((v) => (
@@ -247,10 +247,10 @@ const NewArrivals = () => {
   return (
     <section id="yeni" aria-label="Yeni gelenler" className="bg-paper py-6 lg:py-10">
       <div className="mx-auto mb-3 max-w-7xl px-5 lg:mb-5 lg:px-10">
-        <h2 className="flex items-center gap-3 font-serif text-2xl font-semibold lg:text-3xl">
+        <h2 className="flex items-center gap-3 font-display text-2xl font-bold lg:text-3xl">
           <span className="h-px w-6 bg-olive" aria-hidden="true" />
           <span>
-            Yeni <span className="italic text-olive">gelenler</span>
+            Yeni <span className="text-olive">gelenler</span>
           </span>
         </h2>
       </div>

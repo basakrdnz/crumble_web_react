@@ -36,8 +36,8 @@ const FAQ = () => {
               <span className="h-px w-8 bg-current" aria-hidden="true" />
               SSS
             </p>
-            <h2 className="mt-5 font-serif text-[clamp(44px,11vw,64px)] font-semibold leading-[0.95] lg:text-[clamp(64px,6vw,88px)]">
-              Merak <span className="italic text-olive">edilenler.</span>
+            <h2 className="mt-5 font-display text-[clamp(44px,11vw,64px)] font-extrabold tracking-[-0.035em] leading-[0.95] lg:text-[clamp(64px,6vw,88px)]">
+              Merak <span className="text-olive">edilenler.</span>
             </h2>
             <p className="mt-6 max-w-sm text-lg leading-relaxed text-muted">Crumble Cafe ile ilgili sık sorulan sorular.</p>
           </div>
@@ -53,7 +53,7 @@ const FAQ = () => {
                   aria-expanded={open}
                   className="flex w-full items-center justify-between gap-6 py-6 text-left lg:py-8"
                 >
-                  <span className="font-serif text-2xl font-semibold leading-snug lg:text-3xl">{faq.question}</span>
+                  <span className="font-display text-2xl font-bold leading-snug lg:text-3xl">{faq.question}</span>
                   <Plus
                     className={`h-6 w-6 flex-shrink-0 text-olive transition-transform duration-300 ${open ? "rotate-45" : ""}`}
                     aria-hidden="true"

@@ -20,7 +20,7 @@ const SectionHeader = ({
         {eyebrow}
       </p>
       <h2
-        className={`mt-5 font-serif text-[clamp(44px,11vw,64px)] font-semibold leading-[0.95] tracking-[-0.01em] lg:text-[clamp(64px,6.4vw,96px)] ${
+        className={`mt-5 font-display text-[clamp(44px,11vw,64px)] font-extrabold leading-[0.95] tracking-[-0.035em] lg:text-[clamp(64px,6.4vw,96px)] ${
           dark ? "text-white" : "text-ink"
         }`}
       >

@@ -8,7 +8,7 @@ const Footer = () => {
       <div className="mx-auto max-w-7xl px-5 pt-20 lg:px-10 lg:pt-28">
         <div className="grid grid-cols-1 gap-10 md:grid-cols-3">
           <div>
-            <div className="font-serif text-4xl font-medium tracking-[0.09em] text-cream">CRUMBLE</div>
+            <div className="font-logo text-4xl font-medium tracking-[0.09em] text-cream">CRUMBLE</div>
             <p className="mt-4 max-w-xs leading-relaxed text-cream/70">
               Kahve, sohbet ve şömine başı. Her gün taze, her gün el yapımı.
             </p>
@@ -75,7 +75,7 @@ const Footer = () => {
 
       {/* Sayfayı kapatan dev imza */}
       <div aria-hidden="true" className="select-none overflow-hidden">
-        <div className="-mb-[0.18em] mt-6 text-center font-serif text-[21.5vw] font-medium leading-none tracking-[0.06em] text-cream/[0.07]">
+        <div className="-mb-[0.18em] mt-6 text-center font-logo text-[21.5vw] font-medium leading-none tracking-[0.06em] text-cream/[0.07]">
           CRUMBLE
         </div>
       </div>

@@ -6,7 +6,7 @@ const Location = () => {
   return (
     <section id="location" className="bg-paper py-20 lg:py-32">
       <div className="mx-auto max-w-7xl px-5 lg:px-10">
-        <SectionHeader eyebrow="Konum" title={<>Bizi <span className="italic text-olive">ziyaret</span> edin.</>}>
+        <SectionHeader eyebrow="Konum" title={<>Bizi <span className="text-olive">ziyaret</span> edin.</>}>
           Güneypark'taki kafemizde, şömine başında ya da pencere kenarında; harika lezzetler ve samimi hizmetle sizi
           bekliyoruz.
         </SectionHeader>
@@ -14,7 +14,7 @@ const Location = () => {
         <div className="grid grid-cols-1 gap-6 lg:grid-cols-2 lg:gap-8">
           <div className="space-y-6">
             <div className="rounded-3xl border border-line p-7 md:p-8">
-              <h3 className="font-serif text-3xl font-semibold">İletişim</h3>
+              <h3 className="font-display text-3xl font-bold">İletişim</h3>
               <ul className="mt-6 space-y-5">
                 <li className="flex gap-3">
                   <MapPin className="mt-0.5 h-5 w-5 flex-shrink-0 text-olive" aria-hidden="true" />
@@ -53,7 +53,7 @@ const Location = () => {
             </div>
 
             <div className="rounded-3xl border border-line p-7 md:p-8">
-              <h3 className="flex items-center gap-3 font-serif text-3xl font-semibold">
+              <h3 className="flex items-center gap-3 font-display text-3xl font-bold">
                 <Clock className="h-6 w-6 text-olive" aria-hidden="true" />
                 Çalışma saatleri
               </h3>
@@ -69,7 +69,7 @@ const Location = () => {
             </div>
 
             <div className="rounded-3xl border border-line p-7 md:p-8">
-              <h3 className="font-serif text-3xl font-semibold">Nasıl gelinir?</h3>
+              <h3 className="font-display text-3xl font-bold">Nasıl gelinir?</h3>
               <ul className="mt-6 space-y-5">
                 <li className="flex gap-3">
                   <Car className="mt-0.5 h-5 w-5 flex-shrink-0 text-olive" aria-hidden="true" />
@@ -104,7 +104,7 @@ const Location = () => {
             </div>
 
             <div className="rounded-3xl bg-brick p-8 text-on-brick md:p-10">
-              <h3 className="font-serif text-4xl font-semibold leading-tight md:text-5xl">Ziyarete hazır mısınız?</h3>
+              <h3 className="font-display text-4xl font-bold leading-tight md:text-5xl">Ziyarete hazır mısınız?</h3>
               <p className="mt-3 max-w-[40ch] text-on-brick-muted">
                 Kahveniz ve vitrinde sizi bekleyen günün lezzetleri hazır. Sorularınız için bize her zaman
                 ulaşabilirsiniz.

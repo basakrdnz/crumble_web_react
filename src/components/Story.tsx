@@ -11,7 +11,7 @@ const Story = () => {
   return (
     <section id="story" className="bg-sand py-20 lg:py-32">
       <div className="mx-auto max-w-7xl px-5 lg:px-10">
-        <SectionHeader eyebrow="Hikayemiz" title={<>2022'den <span className="italic text-olive">beri</span> buradayız.</>}>
+        <SectionHeader eyebrow="Hikayemiz" title={<>2022'den <span className="text-olive">beri</span> buradayız.</>}>
           Tutkuyla başladık. El yapımı tatlılar, özel sandviçler ve taze içeceklerle Güneypark'ın sevilen buluşma
           noktası olduk.
         </SectionHeader>
@@ -39,7 +39,7 @@ const Story = () => {
           {stats.map((s) => (
             <div key={s.label} className="flex flex-col-reverse py-8 lg:py-12">
               <dt className="mt-1 text-sm text-muted sm:text-base">{s.label}</dt>
-              <dd className="font-serif text-5xl font-semibold text-olive lg:text-7xl">{s.value}</dd>
+              <dd className="font-display text-5xl font-bold text-olive lg:text-7xl">{s.value}</dd>
             </div>
           ))}
         </dl>
