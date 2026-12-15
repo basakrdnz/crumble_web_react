@@ -1,6 +1,5 @@
-// Gizlilik politikası (Crumble uygulaması ve bu web sitesi). Uygulamadaki KVKK
-// aydınlatma metniyle (crumble deposu: app/assets/yasal/kvkk_tr.txt) aynı
-// içerik; biri değişince diğeri de güncellenir.
+// Gizlilik politikası (Crumble Yönetim uygulaması ve bu web sitesi).
+// Müşteri sipariş uygulaması geliştirilmediği için metinden çıkarıldı.
 
 import { ADDRESS_LINES, EMAIL } from "./info";
 
@@ -19,7 +18,7 @@ export interface PrivacyText {
   sections: PrivacySection[];
 }
 
-export const PRIVACY_UPDATED = "2026-10-27";
+export const PRIVACY_UPDATED = "2026-12-15";
 
 const COMPANY = "Crumble Cafe Gıda Pazarlama Ticaret Limited Şirketi";
 const MERSIS = "0215062003000001";
@@ -28,25 +27,23 @@ const ADDRESS = ADDRESS_LINES.join(", ");
 export const PRIVACY: Record<Lang, PrivacyText> = {
   tr: {
     title: "Gizlilik Politikası ve KVKK Aydınlatma Metni",
-    updated: "Son güncelleme: 27 Ekim 2026",
+    updated: "Son güncelleme: 15 Aralık 2026",
     intro:
-      "Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu'nun (\"KVKK\") 10. maddesi uyarınca, Crumble iPhone uygulaması üzerinden verdiğin siparişler ve crumbleofficial.com web sitesini ziyaretin sırasında kişisel verilerinin nasıl işlendiğini anlatır.",
+      "Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu'nun (\"KVKK\") 10. maddesi uyarınca, Crumble Yönetim uygulamasını kullanırken ve crumbleofficial.com web sitesini ziyaret ederken kişisel verilerin nasıl işlendiğini anlatır.",
     sections: [
       {
         title: "Veri sorumlusu",
         paragraphs: [`${COMPANY}, ${ADDRESS} ("Crumble Kafe"). MERSİS: ${MERSIS}. E-posta: ${EMAIL}`],
       },
       {
-        title: "Uygulamada hangi verileri işliyoruz?",
-        items: [
-          "Cep telefonu numaran: siparişe giriş ve SMS ile doğrulama için.",
-          "Sipariş bilgilerin: sipariş içeriği, tutar, tarih ve saat, sipariş durumu, teslim kodu, siparişi onayladığın sözleşme metinlerinin sürümü.",
-          "Cihaz bildirim anahtarı: siparişin onaylandığında ve hazır olduğunda telefonuna bildirim gönderebilmek için.",
-          "Kullanım ve hata kayıtları: hangi ekranların açıldığı, sepete ekleme ve sipariş gibi olaylar, uygulama çökerse cihaz modeli ve hata ayrıntısı. Bu kayıtlar telefon numaranla eşleştirilmez.",
-          "Güvenlik kayıtları: uygulamanın ve SMS doğrulamanın kötüye kullanılmasını önlemek için teknik kayıtlar.",
-        ],
+        title: "Crumble Yönetim uygulaması",
         paragraphs: [
-          "Uygulamada ödeme alınmaz; ödemeni siparişini teslim alırken kafenin kasasında yaparsın. Kart bilgilerin uygulamaya girilmez. Adını, e-posta adresini ya da konumunu istemiyoruz. Dil ve görünüm tercihlerin yalnızca telefonunda tutulur.",
+          "Crumble Yönetim, yalnızca Crumble Kafe ortaklarının kullandığı bir iç takip uygulamasıdır. Hesaplar kafe tarafından açılır; uygulama içinden kayıt olunmaz.",
+        ],
+        items: [
+          "E-posta adresin ve hesap kimliğin: uygulamaya giriş için.",
+          "Cihaz bildirim anahtarı: kafede yardım gerektiğinde ve önemli durumlarda telefonuna bildirim gönderebilmek için.",
+          "Kafenin işletme kayıtları: uygulamada gösterilen satış, ürün, vardiya ve açık hesap bilgileri kafenin kendi kasa sisteminden gelir. Açık hesaplarda müşterinin adı yer alabilir.",
         ],
       },
       {
@@ -58,42 +55,38 @@ export const PRIVACY: Record<Lang, PrivacyText> = {
       {
         title: "Hangi amaçlarla ve hangi hukuki sebeplerle?",
         items: [
-          "Siparişini almak, hazırlamak ve teslim etmek, gerekirse iptal etmek; siparişinin durumunu bildirmek. Hukuki sebep: bir sözleşmenin kurulması veya ifası için gerekli olması (KVKK m. 5/2-c).",
-          "Mesafeli satış kayıtlarını, muhasebe ve vergi kayıtlarını tutmak. Hukuki sebep: kanuni yükümlülüğün yerine getirilmesi (KVKK m. 5/2-ç).",
-          "Uygulamanın ve SMS doğrulamanın güvenliğini sağlamak; hataları bulup düzeltmek; uygulamanın ve web sitesinin nasıl kullanıldığını genel olarak ölçmek. Hukuki sebep: temel hak ve özgürlüklerine zarar vermemek kaydıyla meşru menfaatimiz (KVKK m. 5/2-f).",
+          "Ortakların kafenin işleyişini takip etmesi ve kafede yardım gerektiğinde haberdar edilmesi. Hukuki sebep: temel hak ve özgürlüklerine zarar vermemek kaydıyla meşru menfaatimiz (KVKK m. 5/2-f).",
+          "Muhasebe ve vergi kayıtlarını tutmak. Hukuki sebep: kanuni yükümlülüğün yerine getirilmesi (KVKK m. 5/2-ç).",
+          "Web sitesinin nasıl kullanıldığını genel olarak ölçmek. Hukuki sebep: çerez bandında verdiğin onay.",
         ],
       },
       {
         title: "Kimlere aktarıyoruz?",
         items: [
-          "Google (Firebase, Google Analytics): uygulamanın altyapı hizmeti (giriş ve SMS doğrulama, sipariş veritabanı, bildirimler, kullanım istatistikleri ve çökme raporları) ve web sitesi istatistikleri. Sipariş verilerin Google'ın Almanya'daki (Frankfurt) sunucularında barındırılır; bazı hizmetler gereği veriler Google'ın başka ülkelerdeki sunucularında da işlenebilir.",
-          "Apple: siparişinle ilgili bildirimlerin telefonuna iletilmesi için (yalnızca cihaz bildirim anahtarı ve bildirim metni).",
+          "Supabase: Crumble Yönetim uygulamasının giriş ve veritabanı altyapısı.",
+          "Expo ve Apple: bildirimlerin telefonuna iletilmesi için (yalnızca cihaz bildirim anahtarı ve bildirim metni).",
+          "Google (Google Analytics, Google Haritalar): yalnızca web sitesinde, yukarıda anlatıldığı şekilde.",
           "Talep hâlinde yetkili kamu kurum ve kuruluşları: kanuni yükümlülükler için.",
         ],
-        paragraphs: ["Verilerini satmıyor, reklam amacıyla kullanmıyor ve üçüncü kişilerle paylaşmıyoruz."],
-      },
-      {
-        title: "Yurt dışına aktarım",
         paragraphs: [
-          "Google sunucularına aktarım KVKK m. 9 kapsamında yurt dışına aktarımdır. Uygulamada bu aktarıma, telefon numaranı doğrularken ayrı bir onay kutusuyla açık rıza verirsin. Uygulama Google altyapısı olmadan çalışamadığı için sipariş verebilmen bu rızaya bağlıdır. Rızanı dilediğin zaman uygulamada Ayarlar → \"Hesabımı ve verilerimi sil\" ile ya da aşağıdaki başvuru yollarıyla geri alabilirsin; geri alma, o tarihe kadar yapılan aktarımları etkilemez.",
+          "Bu hizmet sağlayıcıların sunucuları yurt dışında bulunabilir; bu durumda aktarım KVKK m. 9 kapsamında yurt dışına aktarımdır. Verilerini satmıyor, reklam amacıyla kullanmıyor ve başka üçüncü kişilerle paylaşmıyoruz.",
         ],
       },
       {
         title: "Ne kadar süre saklıyoruz?",
         items: [
-          "Telefon numaran ve bildirim anahtarın: hesabını silene kadar.",
-          "Mesafeli satış onay kayıtları: siparişten itibaren 3 yıl.",
-          "Sipariş kayıtları (içerik, tutar, tarih): Türk Ticaret Kanunu ve Vergi Usul Kanunu gereği 10 yıl. Hesabını sildiğinde bu kayıtlar telefon numaranla bağı kesilerek isimsiz olarak saklanır.",
-          "Kullanım ve çökme kayıtları, web sitesi istatistikleri: en fazla 14 ay.",
+          "Crumble Yönetim hesap bilgileri ve bildirim anahtarı: hesap kapatılana kadar.",
+          "Satış ve muhasebe kayıtları: Türk Ticaret Kanunu ve Vergi Usul Kanunu gereği 10 yıl.",
+          "Web sitesi istatistikleri: en fazla 14 ay.",
         ],
         paragraphs: ["Süre dolduğunda verilerin silinir, yok edilir ya da anonim hâle getirilir."],
       },
       {
         title: "Hesabını ve verilerini silmek",
         paragraphs: [
-          "Uygulamada Ayarlar → \"Hesabımı ve verilerimi sil\" ile telefon numaran, bildirim anahtarların ve KVKK onay kaydın hemen silinir; geçmiş siparişlerin isimsiz kalır. Süren bir siparişin varsa silme, sipariş bittikten sonra yapılabilir. Uygulamaya erişemiyorsan " +
+          "Crumble Yönetim hesabının kapatılmasını ve verilerinin silinmesini " +
             EMAIL +
-            " adresine kayıtlı telefon numaranla yazabilirsin.",
+            " adresine yazarak isteyebilirsin. Kanunen saklanması gereken muhasebe kayıtları süresi dolana kadar tutulur.",
         ],
       },
       {
@@ -106,32 +99,30 @@ export const PRIVACY: Record<Lang, PrivacyText> = {
         title: "Başvuru ve iletişim",
         paragraphs: [
           `Başvurunu ${EMAIL} adresine e-postayla ya da ${ADDRESS} adresine yazılı olarak iletebilirsin. Başvurun en geç 30 gün içinde ücretsiz olarak sonuçlandırılır.`,
-          "Bu politikayı değiştirirsek güncel hâlini bu sayfada yayınlar, önemli değişikliklerde uygulamada yeniden onayını isteriz.",
+          "Bu politikayı değiştirirsek güncel hâlini bu sayfada yayınlarız.",
         ],
       },
     ],
   },
   en: {
     title: "Privacy Policy",
-    updated: "Last updated: 27 October 2026",
+    updated: "Last updated: 15 December 2026",
     intro:
-      "This policy explains how your personal data is processed when you order through the Crumble iPhone app and visit crumbleofficial.com, in line with Turkey's Personal Data Protection Law No. 6698 (\"KVKK\"). The Turkish version prevails.",
+      "This policy explains how your personal data is processed when you use the Crumble Yönetim app and visit crumbleofficial.com, in line with Turkey's Personal Data Protection Law No. 6698 (\"KVKK\"). The Turkish version prevails.",
     sections: [
       {
         title: "Data controller",
         paragraphs: [`${COMPANY}, ${ADDRESS}, Turkey ("Crumble Kafe"). MERSIS: ${MERSIS}. Email: ${EMAIL}`],
       },
       {
-        title: "What we process in the app",
-        items: [
-          "Your mobile number: to sign in for ordering and verify it by SMS.",
-          "Your orders: items, amount, date and time, status, pickup code, and the version of the sales terms you accepted.",
-          "Device notification token: to notify you when your order is accepted and ready.",
-          "Usage and crash data: screens opened, events such as adding to cart and ordering, and device model and error details if the app crashes. This is not linked to your phone number.",
-          "Security records: technical logs to prevent abuse of the app and SMS verification.",
-        ],
+        title: "The Crumble Yönetim app",
         paragraphs: [
-          "No payment is taken in the app; you pay at the café counter when you pick up your order. Card details are never entered in the app. We don't ask for your name, email address or location. Language and appearance settings stay on your phone.",
+          "Crumble Yönetim is an internal app used only by the partners of Crumble Kafe. Accounts are created by the café; there is no sign-up in the app.",
+        ],
+        items: [
+          "Your email address and account ID: to sign in.",
+          "Device notification token: to notify you when the café needs help and about important events.",
+          "The café's business records: the sales, product, shift and open-tab information shown in the app comes from the café's own point-of-sale system. Open tabs may include a customer's name.",
         ],
       },
       {
@@ -143,42 +134,38 @@ export const PRIVACY: Record<Lang, PrivacyText> = {
       {
         title: "Why, and on what legal basis",
         items: [
-          "To take, prepare, hand over and, if needed, cancel your order, and to tell you its status. Basis: performance of a contract (KVKK art. 5/2-c).",
-          "To keep distance-sales, accounting and tax records. Basis: legal obligation (KVKK art. 5/2-ç).",
-          "To keep the app and SMS verification secure, find and fix errors, and measure in general how the app and website are used. Basis: our legitimate interest, provided your fundamental rights are not harmed (KVKK art. 5/2-f).",
+          "To let the partners follow how the café is running and alert them when the café needs help. Basis: our legitimate interest, provided your fundamental rights are not harmed (KVKK art. 5/2-f).",
+          "To keep accounting and tax records. Basis: legal obligation (KVKK art. 5/2-ç).",
+          "To measure in general how the website is used. Basis: the consent you give in the cookie banner.",
         ],
       },
       {
         title: "Who we share it with",
         items: [
-          "Google (Firebase, Google Analytics): the app's infrastructure (sign-in and SMS verification, order database, notifications, usage statistics and crash reports) and website statistics. Order data is hosted on Google's servers in Germany (Frankfurt); some services may also process data on Google servers in other countries.",
-          "Apple: to deliver order notifications to your phone (device notification token and notification text only).",
+          "Supabase: sign-in and database infrastructure for the Crumble Yönetim app.",
+          "Expo and Apple: to deliver notifications to your phone (device notification token and notification text only).",
+          "Google (Google Analytics, Google Maps): on the website only, as described above.",
           "Public authorities, when legally required.",
         ],
-        paragraphs: ["We don't sell your data, use it for advertising or share it with other third parties."],
-      },
-      {
-        title: "Transfer abroad",
         paragraphs: [
-          "Transfer to Google's servers is a transfer abroad under KVKK art. 9. In the app you give explicit consent to it with a separate checkbox when verifying your number. Because the app cannot work without Google's infrastructure, ordering depends on this consent. You can withdraw it at any time with Settings → \"Delete my account and data\" or through the contact details below; withdrawal does not affect transfers made before it.",
+          "These providers' servers may be located outside Turkey; in that case the transfer is a transfer abroad under KVKK art. 9. We don't sell your data, use it for advertising or share it with other third parties.",
         ],
       },
       {
         title: "How long we keep it",
         items: [
-          "Phone number and notification token: until you delete your account.",
-          "Distance-sales consent records: 3 years from the order.",
-          "Order records (items, amount, date): 10 years, as required by the Turkish Commercial Code and Tax Procedure Law. When you delete your account they are kept anonymously, unlinked from your phone number.",
-          "Usage and crash data, website statistics: up to 14 months.",
+          "Crumble Yönetim account details and notification token: until the account is closed.",
+          "Sales and accounting records: 10 years, as required by the Turkish Commercial Code and Tax Procedure Law.",
+          "Website statistics: up to 14 months.",
         ],
         paragraphs: ["After that, data is deleted, destroyed or anonymised."],
       },
       {
         title: "Deleting your account and data",
         paragraphs: [
-          "In the app, Settings → \"Delete my account and data\" immediately deletes your phone number, notification tokens and privacy consent record; past orders stay anonymous. If an order is in progress, you can delete once it is finished. If you can't access the app, email " +
+          "You can ask for your Crumble Yönetim account to be closed and your data deleted by emailing " +
             EMAIL +
-            " from or mentioning your registered phone number.",
+            ". Accounting records that the law requires us to keep are kept until that period ends.",
         ],
       },
       {
@@ -191,7 +178,7 @@ export const PRIVACY: Record<Lang, PrivacyText> = {
         title: "Contact",
         paragraphs: [
           `Send requests to ${EMAIL} or in writing to ${ADDRESS}, Turkey. We answer free of charge within 30 days.`,
-          "If we change this policy, we publish the current version on this page and ask for your consent again in the app for significant changes.",
+          "If we change this policy, we publish the current version on this page.",
         ],
       },
     ],
